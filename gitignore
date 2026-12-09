@@ -1,0 +1,17 @@
+# Fichiers Android
+.gradle/
+build/
+*/build/
+local.properties
+
+# Fichiers de configuration
+.idea/
+*.iml
+
+# Fichiers temporaires
+*.log
+.DS_Store
+
+# Clés privées
+*.jks
+*.keystore
