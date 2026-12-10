@@ -1,0 +1,17 @@
+
+<resources>
+    <string name="app_name">Gestion Stock &amp; Péremptions Pro</string>
+    <string name="welcome_message">Bienvenue dans Gestion Stock &amp; Péremptions Pro</string>
+    <string name="dashboard">Tableau de bord</string>
+    <string name="products">Produits</string>
+    <string name="stock">Gestion du stock</string>
+    <string name="categories">Catégories</string>
+    <string name="expiration">Dates de péremption</string>
+    <string name="alerts">Alertes</string>
+    <string name="employees">Employés</string>
+    <string name="settings">Paramètres</string>
+    <string name="reports">Rapports</string>
+    <string name="login">Connexion</string>
+    <string name="logout">Déconnexion</string>
+    <string name="currency">FCFA</string>
+</resources>
