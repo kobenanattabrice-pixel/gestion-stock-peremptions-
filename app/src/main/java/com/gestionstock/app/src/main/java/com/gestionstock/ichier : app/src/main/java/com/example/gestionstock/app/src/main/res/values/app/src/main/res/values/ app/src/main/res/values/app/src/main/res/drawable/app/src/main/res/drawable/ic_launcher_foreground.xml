@@ -1,0 +1,27 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Symbole de boîte de stockage -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,35 L54,18 L88,35 L54,52 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,40 L48,54 L48,85 L20,70 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,54 L88,40 L88,70 L60,85 Z" />
+
+    <!-- Symbole de validation -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M42,65 L49,72 L66,54 L72,60 L49,83 L36,71 Z" />
+
+</vector>
