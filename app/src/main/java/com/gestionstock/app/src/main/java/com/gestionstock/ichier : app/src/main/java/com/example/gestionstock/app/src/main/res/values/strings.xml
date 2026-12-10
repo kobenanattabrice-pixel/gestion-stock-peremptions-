@@ -1,0 +1,15 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gestion Stock &amp; Péremptions Pro</string>
+    <string name="welcome_message">Bienvenue dans votre application de gestion de stock</string>
+    <string name="stock">Gestion du stock</string>
+    <string name="products">Produits</string>
+    <string name="expiration">Dates de péremption</string>
+    <string name="alerts">Alertes</string>
+    <string name="settings">Paramètres</string>
+    <string name="currency">FCFA</string>
+    <string name="add_product">Ajouter un produit</string>
+    <string name="save">Enregistrer</string>
+    <string name="cancel">Annuler</string>
+</resources>
